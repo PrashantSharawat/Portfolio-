@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prashant - Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css"/>
+    
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">Prashant's Portfolio</div>
+        <div class="right">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Services</a></li>
+                <li><a href="/">Projects</a></li>
+                <li><a href="/">Contact Me</a></li>
+
+                
+            </ul>        
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection">
+        <div class="leftSection">
+          Hi,  My name is <div class="purple">Prashant Sharawat</div>
+        
+          <div>and I am passionate </div>
+          <span id="element"></span>
+          <div class="buttons">
+            <button class="btn"><a href="Prashant sharawat_Resume.pdf"  style="text-decoration: none; color: white;" >Download Resume</a></button>
+            <button class="btn"><a href="https://github.com/PrashantSharawat"  target="_blank" style="text-decoration: none;color:  white;">Visit GitHub</a></button>
+          </div>
+        </div>
+        <div class="rightSection">
+          <img src="programmer.png" alt="" />
+        </div>
+      </section>
+      <hr>
+      <section class="secondSection">
+        <span class="text-gray"><i>What I have done so far</i></span>
+        <h1>Projects & Experience</h1>
+
+        <div class="box">
+
+          <div class="vertical">
+            <img class="image-top" src="enginner.png" alt=""> 
+            <div class="vertical-title">
+              <p>wanderlust</p> 
+              E-Commerce Website (MERN)            
+            </div>
+            <div class="vertical-desc">
+              A full-stack e-commerce web application built using the MERN stack.
+              Includes user authentication, product listing, cart functionality, and secure checkout.
+              Focused on creating a scalable backend, clean UI, and smooth user experience with real-world e-commerce features.                       
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img class="image-top" src="react.png" alt=""> 
+            <div class="vertical-title">
+              Weather App React           
+            </div>
+            <div class="vertical-desc">
+              A dynamic weather application developed using React and public weather APIs.
+              Users can search any city to get real-time temperature, humidity, and weather conditions.
+              Implemented React hooks for state management and API data handling.
+            </div>
+          </div>
+          
+          <div class="vertical">
+            <img class="image-top" src="deployment.png" alt=""> 
+            <div class="vertical-title">
+             deployments            
+            </div>
+            <div class="vertical-desc">
+              Worked on deploying full-stack and frontend projects using modern deployment tools.
+              Handled frontend-backend integration and learned how to host applications efficiently.
+              This experience strengthened understanding of production-ready applications.
+            </div>
+          </div>
+         
+          <div class="vertical">
+            <img class="image-top" src="internship.png" alt=""> 
+            <div class="vertical-title">
+              Web Development Intern | CodeSoft            
+            </div>
+            <div class="vertical-desc">
+              Worked as a Web Development Intern where I built responsive web pages and components.
+              Improved problem-solving skills and real-world project workflow understanding.
+            </div>
+          </div>
+          
+
+        </div>
+
+
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="footer-first">
+          <h3>Prashant's Developer Portfolio</h3>
+        </div>
+        <div class="footer-second">
+          <ul>
+            <li>My Work</li>
+            <li>Skills</li>
+            <li>contact me</li>
+            <li>services</li>
+          </ul>
+        </div>
+        <div class="footer-third">
+          <ul>
+            <li>Avalibility</li>
+            <li>Email</li>
+            <li>Github</li>
+            <li>Linkedin</li>
+            
+          </ul>
+        </div>
+        <div class="footer-fourth">
+          <ul>
+            <li>Social Presence</li>
+            <li>Experience</li>
+            <li>Quick Link</li>
+            <li>Status</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-rights">
+        copyright &#169; www.prashantportfolio.com | All rights reserved
+      </div>
+
+    </footer>
+
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+      <!-- Setup and start animation! -->
+    <script>
+      var typed = new Typed('#element', {
+        strings: ['Software Developer', 'Web Developer','Full Stack Developer'],
+        typeSpeed: 50,
+      });
+    </script>
+  </body>
+</html>
